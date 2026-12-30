@@ -1,0 +1,21 @@
+deal_id,account_id,company_name,outcome,closed_at,amount_usd,loss_reason,signals_present
+D-01,ACC-201,Alder Freight,won,2026-09-04,48000,,demo_requested;pricing_page_visit;g2_comparison
+D-02,ACC-202,Bramble Bio,lost,2026-09-09,22000,no_budget,content_download
+D-03,ACC-203,Crestline SaaS,won,2026-09-14,62000,,pricing_page_visit;g2_comparison;product_trial
+D-04,ACC-204,Dunmore Retail,lost,2026-09-18,18000,timing,content_download;job_posting_revops
+D-05,ACC-205,Elmwood Tech,won,2026-09-23,55000,,demo_requested;pricing_page_visit;product_trial
+D-06,ACC-206,Foxglove Media,lost,2026-09-29,25000,price,content_download
+D-07,ACC-207,Gorse Logistics,won,2026-10-05,74000,,pricing_page_visit;g2_comparison
+D-08,ACC-208,Hawthorn Health,lost,2026-10-11,30000,competitor,content_download;job_posting_revops
+D-09,ACC-209,Ironwood Cloud,won,2026-10-16,81000,,demo_requested;pricing_page_visit;g2_comparison
+D-10,ACC-210,Juniper Energy,lost,2026-10-22,29000,no_decision,content_download
+D-11,ACC-211,Kestrel Data,won,2026-10-28,67000,,pricing_page_visit;product_trial;g2_comparison
+D-12,ACC-212,Larkspur FinTech,lost,2026-11-03,31000,price,content_download;job_posting_revops
+D-13,ACC-213,Marigold Ops,won,2026-11-09,53000,,demo_requested;pricing_page_visit
+D-14,ACC-214,Nettle Systems,lost,2026-11-14,24000,timing,content_download
+D-15,ACC-215,Oakhaven SaaS,won,2026-11-20,90000,,pricing_page_visit;g2_comparison;product_trial
+D-16,ACC-216,Pinecrest Labs,lost,2026-11-25,27000,no_budget,content_download;job_posting_revops
+D-17,ACC-217,Quarry Logistics,won,2026-12-02,72000,,pricing_page_visit;g2_comparison
+D-18,ACC-218,Rowan Retail,lost,2026-12-08,21000,no_decision,content_download;job_posting_revops
+D-19,ACC-219,Spruce Cloud,won,2026-12-14,84000,,pricing_page_visit;g2_comparison;demo_requested
+D-20,ACC-220,Thistle Corp,lost,2026-12-19,26000,timing,content_download;job_posting_revops

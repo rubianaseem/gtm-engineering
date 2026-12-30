@@ -1,0 +1,14 @@
+{
+  "approval_ttl_hours": 48,
+  "blocked_identities": ["agent", "bot", "ci-bot", "claude", "service-account"],
+  "approvers": {
+    "revops-lead": {
+      "name": "Priya Patel",
+      "role": "Head of RevOps"
+    },
+    "gtm-eng": {
+      "name": "Hannah Brooks",
+      "role": "GTM Engineer"
+    }
+  }
+}

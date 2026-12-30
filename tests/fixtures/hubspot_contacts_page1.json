@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "101",
+      "properties": {
+        "email": "elena.kovacs@northbridge-uk.example",
+        "firstname": "Elena",
+        "lastname": "Kovacs",
+        "jobtitle": "VP of Revenue Operations",
+        "company": "Northbridge UK",
+        "country": "UK",
+        "hs_analytics_source": "demo_request",
+        "hs_analytics_num_page_views": "12",
+        "num_conversion_events": "2",
+        "hubspot_owner_id": "REP-01"
+      }
+    }
+  ],
+  "paging": {
+    "next": { "after": "cursor-2" }
+  }
+}

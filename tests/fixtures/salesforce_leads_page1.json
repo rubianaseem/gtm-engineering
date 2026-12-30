@@ -1,0 +1,19 @@
+{
+  "totalSize": 1,
+  "done": true,
+  "records": [
+    {
+      "Id": "00Q000000000001",
+      "FirstName": "Rachel",
+      "LastName": "Kim",
+      "Email": "rkim@cedarline.example",
+      "Title": "Director of Marketing Ops",
+      "Company": "Cedarline Health",
+      "Country": "US",
+      "Phone": "+14155550199",
+      "LeadSource": "organic_search",
+      "OwnerId": "",
+      "CreatedDate": "2026-12-29T11:20:00Z"
+    }
+  ]
+}

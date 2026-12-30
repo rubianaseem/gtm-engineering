@@ -1,0 +1,118 @@
+version: 0.1.0
+
+intake:
+  country_aliases:
+    uk: GB
+    united kingdom: GB
+    england: GB
+    usa: US
+    united states: US
+    germany: DE
+    france: FR
+    canada: CA
+  junk_domains:
+    - mailinator.com
+    - guerrillamail.com
+    - tempmail.example
+    - example.invalid
+  junk_tokens:
+    - test
+    - asdf
+    - qwerty
+    - fake
+    - spam
+
+scoring:
+  source_weights:
+    demo_request: 10
+    product_signup: 8
+    referral: 8
+    organic_search: 6
+    paid_search: 5
+    webinar: 4
+    default: 2
+  industry_weights:
+    B2B SaaS: 15
+    Logistics: 12
+    FinTech: 12
+    Healthcare Tech: 10
+    Manufacturing: 8
+  employee_bands:
+    - min: 50
+      max: 249
+      points: 10
+    - min: 250
+      max: 1999
+      points: 15
+    - min: 2000
+      max: 50000
+      points: 10
+  revenue_bands:
+    - min: 5000000
+      max: 49999999
+      points: 5
+    - min: 50000000
+      max: 1000000000
+      points: 10
+  decision_maker_keywords:
+    - vp
+    - vice president
+    - head of
+    - director
+    - chief
+    - cro
+    - cmo
+    - cto
+    - founder
+  decision_maker_bonus: 10
+  engagement_weights:
+    pageviews_30d: 0.5
+    content_downloads: 3
+    webinar_attended: 5
+  signal_weights:
+    demo_requested: 14
+    pricing_page_visit: 8
+    g2_comparison: 7
+    product_trial: 10
+    job_posting_revops: 6
+    content_download: 6
+  signal_half_life_days: 14
+  signal_max_age_days: 45
+  tiers:
+    hot: 70
+    warm: 45
+
+routing:
+  enterprise_min_employees: 500
+  mid_market_min_employees: 50
+  country_to_region:
+    GB: EMEA
+    DE: EMEA
+    FR: EMEA
+    NL: EMEA
+    IE: EMEA
+    US: NA
+    CA: NA
+
+handoff:
+  ready_score: 70
+  send_back_score: 40
+  short_notice_hours: 24
+
+followup:
+  evidence_max_age_days: 45
+  max_body_words: 120
+  banned_phrases:
+    - guaranteed roi
+    - 10x your pipeline
+    - revolutionary ai
+
+learning:
+  min_won_deals: 5
+  min_lost_deals: 5
+  min_signal_observations: 3
+  holdout_ratio: 0.3
+  max_weight_step: 3
+  min_weight: 1
+  max_weight: 25
+  backtest_signal_threshold: 16

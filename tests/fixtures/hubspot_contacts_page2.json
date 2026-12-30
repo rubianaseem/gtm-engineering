@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": "102",
+      "properties": {
+        "email": "d.okafor@copperleaf.example",
+        "firstname": "Daniel",
+        "lastname": "Okafor",
+        "jobtitle": "Head of Growth",
+        "company": "Copperleaf Analytics",
+        "country": "GB",
+        "hs_analytics_source": "product_signup",
+        "hs_analytics_num_page_views": "18",
+        "num_conversion_events": "3",
+        "hubspot_owner_id": ""
+      }
+    }
+  ]
+}

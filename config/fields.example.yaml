@@ -1,0 +1,37 @@
+# Example CRM field mapping for HubSpot and Salesforce read-only connectors.
+hubspot:
+  contact:
+    email: email
+    first_name: firstname
+    last_name: lastname
+    job_title: jobtitle
+    company: company
+    country: country
+    signup_source: hs_analytics_source
+    owner_id: hubspot_owner_id
+  company:
+    company_name: name
+    domain: domain
+    industry: industry
+    employee_count: numberofemployees
+    annual_revenue_usd: annualrevenue
+    owner_id: hubspot_owner_id
+
+salesforce:
+  lead:
+    email: Email
+    first_name: FirstName
+    last_name: LastName
+    job_title: Title
+    company: Company
+    country: Country
+    signup_source: LeadSource
+    owner_id: OwnerId
+  account:
+    company_name: Name
+    domain: Website
+    parent_account_id: ParentId
+    industry: Industry
+    employee_count: NumberOfEmployees
+    annual_revenue_usd: AnnualRevenue
+    owner_id: OwnerId

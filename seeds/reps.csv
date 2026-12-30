@@ -1,0 +1,7 @@
+rep_id,name,email,region,segment,out_of_office,capacity_max,active_leads
+REP-01,Claire Bennett,claire@synthetic-gtm.example,EMEA,ENTERPRISE,false,25,12
+REP-02,Lukas Weber,lukas@synthetic-gtm.example,EMEA,ENTERPRISE,true,25,10
+REP-03,Amira Hassan,amira@synthetic-gtm.example,EMEA,MID_MARKET,false,25,8
+REP-04,David Chen,david@synthetic-gtm.example,NA,MID_MARKET,false,25,25
+REP-05,Sofia Alvarez,sofia@synthetic-gtm.example,NA,MID_MARKET,false,25,11
+REP-06,Marcus Reid,marcus@synthetic-gtm.example,NA,ENTERPRISE,false,25,9

@@ -1,0 +1,9 @@
+account_id,company_name,domain,domain_aliases,parent_account_id,industry,employee_count,annual_revenue_usd,owner_id,country,open_opportunity,is_customer
+ACC-100,Northbridge Group,northbridge.example,northbridge-hq.example,,Logistics,1200,85000000,REP-01,GB,false,false
+ACC-101,Northbridge UK,northbridge-uk.example,,ACC-100,Logistics,280,22000000,,GB,false,false
+ACC-102,Cedarline Health,cedarline.example,cedarlinehealth.example,,Healthcare Tech,420,38000000,,US,false,false
+ACC-103,Bracken Energy,bracken-energy.example,,,Manufacturing,900,110000000,REP-02,DE,true,false
+ACC-104,Copperleaf Analytics,copperleaf.example,,,B2B SaaS,180,19000000,,GB,false,false
+ACC-105,Harborview Freight,harborview.example,,,Logistics,310,31000000,REP-04,US,false,true
+ACC-106,Kestrel Cloud,kestrelcloud.example,,,B2B SaaS,620,64000000,,US,false,false
+ACC-107,Redstone Bio,redstonebio.example,,,Healthcare Tech,140,14000000,,CA,false,false
